@@ -1,3 +1,4 @@
+import { Button } from "@/components/ui/button";
 import Link from "next/link";
 
 export default function Home() {
@@ -7,12 +8,9 @@ export default function Home() {
       <p className="text-lg text-zinc-600 dark:text-zinc-400">
         Welcome to the Job Board!
       </p>
-      <Link
-        href="/jobs"
-        className="mt-4 px-4 py-2 bg-blue-500 text-white rounded-md hover:bg-blue-600"
-      >
-        View Jobs
-      </Link>
+      <Button variant="default" className="mt-4">
+        <Link href="/dashboard/applications">Go to Applications</Link>
+      </Button>
     </div>
   );
 }
