@@ -1,6 +1,6 @@
 import { Job } from "@/types";
 
-export const jobsData: Job[] = [
+export const JobsData: Job[] = [
   {
     id: "1",
     title: "Frontend Developer",

@@ -1,13 +1,13 @@
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
-import { jobsData } from "@/data/JobsData";
+import { JobsData } from "@/data/JobsData";
 
 // type Props = {
 //   jobs: Job[];
 // };
 
 function FeaturedJobs() {
-  const featuredJobs = jobsData.slice(0, 6);
+  const featuredJobs = JobsData.slice(0, 6);
 
   return (
     <section className="max-w-7xl mx-auto px-6 py-16">
